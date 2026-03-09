@@ -1,0 +1,18 @@
+{
+  "layers": [
+    {
+      "texture": "examplemod:plastic"
+    }
+  ],
+  "defense": {
+    "helmet": 2,
+    "chestplate": 4,
+    "leggings": 3,
+    "boots": 1
+  },
+  "enchantment_value": 10,
+  "equip_sound": "minecraft:item.armor.equip_generic",
+  "toughness": 0.0,
+  "knockback_resistance": 0.0,
+  "repair_ingredient": "#examplemod:plastic"
+}
